@@ -3,7 +3,7 @@ Welcome to the design-patterns-java wiki!
 
 
 
-doc you can also refer:
+documents that you can also refer to:
 
 1)http://www.tutorialspoint.com/design_pattern/
 
