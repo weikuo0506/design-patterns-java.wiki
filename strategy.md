@@ -1,0 +1,1 @@
+1)has-a is better than is-a
